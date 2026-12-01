@@ -115,19 +115,19 @@ visitorCounterFallback.hidden = true;
    texto dentro do eyebrow e o segundo existe so depois que o JavaScript cria a imagem.
    Sem essas chaves traduzidas os dois cairiam para o portugues. */
 Object.assign(translations.en, {
-  heroEyebrow: 'HOMEBREW PROJECT / NINTENDO DSi XL / V19.7',
+  heroEyebrow: 'HOMEBREW PROJECT / NINTENDO DSi XL / V19.8',
   counterAlt: 'Site view counter',
   counterUnavailable: 'View counter unavailable',
-  pageTitle: 'FNAF 2 DSi XL | Engineering Showcase V19.7',
+  pageTitle: 'FNAF 2 DSi XL | Engineering Showcase V19.8',
   pageDescription: 'FNAF 2 for Nintendo DSi XL — homebrew project V19.7 and a C/C++ development technical portfolio.'
 });
 Object.assign(translations.es, {
-  heroEyebrow: 'PROYECTO HOMEBREW / NINTENDO DSi XL / V19.7',
+  heroEyebrow: 'PROYECTO HOMEBREW / NINTENDO DSi XL / V19.8',
   counterAlt: 'Contador de visitas del sitio',
   counterUnavailable: 'Contador de visitas no disponible'
 });
 Object.assign(translations.fr, {
-  heroEyebrow: 'PROJET HOMEBREW / NINTENDO DSi XL / V19.7',
+  heroEyebrow: 'PROJET HOMEBREW / NINTENDO DSi XL / V19.8',
   counterAlt: 'Compteur de visites du site',
   counterUnavailable: 'Compteur de visites indisponible'
 });
@@ -171,6 +171,10 @@ Object.assign(translations.en, {
   tV7Title: 'Title prototype', tV7Text: 'Warning sequence and menu under test; diagnostic messages found in the binary.', tV9Title: 'Opening menu', tV9Text: 'Title structure and Night 1/Custom Night selection identifiable.', tV11Title: 'Menu expansion', tV11Text: 'More embedded content and named animatronic references.', tV12Title: 'Office and masks', tV12Text: 'References to office scenes, mask frames and camera feed.', tV13Title: 'Audio and end states', tV13Text: 'Audio-loading records and Game Over/Night Complete references.', tV14Title: 'Logic and debugging', tV14Text: 'Clock/timing diagnostics and references to office components.', tV15Title: 'Feature expansion', tV15Text: 'Significant binary-size increase and new phone-call data; exact content requires source code.', tV16Title: 'Cameras and controls', tV16Text: 'Diagnostics for camera open/selection and Music Box availability.', tV171Title: 'Incremental changes', tV171Text: 'Embedded content grew; specific changes cannot be determined from the ROM alone.', tV18Title: 'Introductions and cutscenes', tV18Text: 'References to night_intro, dream_mask and dream_puppet; described as a stable milestone.', tV181Title: 'Startup fix', tV181Text: 'Build named BootFix, with additional static-camera references.', tV190Title: 'Victory screen', tV190Text: 'NIGHT SURVIVED and TAP CONTINUE strings found in the binary.',
   archiveSize1: '1.00 MiB · archived ROM', archiveSize2: '0.94 MiB · archived ROM', archiveSize3: '2.44 MiB · archived ROM', archiveSize4: '5.27 MiB · archived ROM', archiveSize5: '5.54 MiB · archived ROM', archiveSize6: '10.51 MiB · archived ROM', archiveSize7: '22.04 MiB · archived ROM', archiveSize8: '22.67 MiB · archived ROM', archiveSize9: '25.60 MiB · archived ROM', archiveSize10: '25.65 MiB · archived ROM', archiveSize11: '25.17 MiB · archived ROM'
 });
+
+Object.assign(translations.en, {"interfaceTag": "UI PATCH", "interfaceTitle": "Original menu artwork, with consistent frames.", "interfaceMenu": "All 32 menu frames are aligned from Night 1 to Night 7. The metal frame, type and blue glow are preserved. Extra options stay dimmed until Night 6 without shifting the rest of the menu.", "interfaceTouch": "The mask, tablet, and lights also keep their positions and touch targets across states.", "interfaceDownload": "DOWNLOAD V19.8 PLAYER BUILD ↧", "interfaceNote": "Standard .nds file for Nintendo DSi/DSi XL. No DEV menu. Build, automated tests and embedded assets verified; this patch has not yet been tested on a physical DSi.", "interfaceAlt": "Four FNAF 2 DSi menu states aligned in the same metal frame", "interfaceCaption": "MENU FRAME PREVIEW", "releaseRomTag": "ROM V19.8", "sourceMismatch": "Player ROM: V19.8 · Historical source in the repository: V19.6.2.", "releaseIntro": "Download V19.8 with the interface patch or follow the project on Game Jolt. The historical repository source is marked V19.6.2."});
+Object.assign(translations.es, {"interfaceTag": "PARCHE DE INTERFAZ", "interfaceTitle": "El arte original del menú, con imágenes alineadas.", "interfaceMenu": "Los 32 cuadros del menú están alineados de la Noche 1 a la Noche 7. Se conservan el marco metálico, la tipografía y el brillo azul. Las opciones extra siguen atenuadas hasta la Noche 6 sin mover las demás.", "interfaceTouch": "La máscara, la tableta y las luces mantienen su posición y área táctil al cambiar de estado.", "interfaceDownload": "DESCARGAR V19.8 PARA JUGAR ↧", "interfaceNote": "Archivo .nds normal para Nintendo DSi/DSi XL, sin menú DEV. Compilación, pruebas automáticas y recursos verificados. Falta probar el parche en una DSi física.", "interfaceAlt": "Cuatro estados del menú de FNAF 2 DSi en el mismo marco metálico", "interfaceCaption": "VISTA PREVIA DEL MENÚ", "releaseRomTag": "ROM V19.8", "sourceMismatch": "ROM para jugar: V19.8 · Código histórico del repositorio: V19.6.2.", "releaseIntro": "Descarga la V19.8 con el parche de interfaz o sigue el proyecto en Game Jolt. El código histórico del repositorio está marcado como V19.6.2."});
+Object.assign(translations.fr, {"interfaceTag": "CORRECTIF D’INTERFACE", "interfaceTitle": "Le graphisme d’origine du menu, avec des images alignées.", "interfaceMenu": "Les 32 images du menu sont alignées de la Nuit 1 à la Nuit 7. Le cadre métallique, la police et la lueur bleue sont conservés. Les options supplémentaires restent grisées jusqu’à la Nuit 6, sans déplacer le reste du menu.", "interfaceTouch": "Le masque, la tablette et les lumières gardent leur position et leur zone tactile lors des changements d’état.", "interfaceDownload": "TÉLÉCHARGER LA V19.8 POUR JOUER ↧", "interfaceNote": "Fichier .nds standard pour Nintendo DSi/DSi XL, sans menu DEV. Compilation, tests automatisés et ressources vérifiés. Ce correctif reste à tester sur une DSi physique.", "interfaceAlt": "Quatre états du menu de FNAF 2 DSi dans le même cadre métallique", "interfaceCaption": "APERÇU DU MENU", "releaseRomTag": "ROM V19.8", "sourceMismatch": "ROM pour jouer : V19.8 · Code source historique du dépôt : V19.6.2.", "releaseIntro": "Téléchargez la V19.8 avec le correctif d’interface ou suivez le projet sur Game Jolt. Le code source historique du dépôt est identifié comme V19.6.2."});
 
 const staticTextTranslations = [
   ['.section-label', [
@@ -246,7 +250,7 @@ for (const [selector, entries] of staticTextTranslations) {
 const heroEyebrow = document.querySelector('.hero .eyebrow');
 const heroEyebrowText = Array.from(heroEyebrow.childNodes).find(node => node.nodeType === Node.TEXT_NODE);
 if (heroEyebrowText) {
-  original.heroEyebrow = 'PROJETO HOMEBREW / NINTENDO DSi XL / V19.7';
+  original.heroEyebrow = 'PROJETO HOMEBREW / NINTENDO DSi XL / V19.8';
   heroEyebrow.dataset.i18n = 'heroEyebrow';
 }
 
