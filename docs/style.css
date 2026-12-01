@@ -202,3 +202,10 @@ h2,h3{overflow-wrap:break-word}.feature-grid{grid-template-columns:repeat(3,minm
 .feedback-progress[hidden]{display:none}
 .feedback-privacy{margin:8px 0 0;color:#8c9aa5;font:11px/1.7 'IBM Plex Mono',monospace}
 .feedback-form input[type=file]::file-selector-button{margin-right:12px;padding:8px 12px;border:1px solid #4b6670;border-radius:4px;background:#152530;color:var(--cyan);font:600 11px 'IBM Plex Mono',monospace;cursor:pointer}
+
+/* The menu sheet uses its native proportions, unlike the vertical test screenshots. */
+.interface-preview{align-self:start;min-width:0;width:100%;max-width:540px;margin:0;border:1px solid #314956;border-radius:10px;overflow:hidden;background:#0b121a}
+.interface-preview a{display:block}
+.interface-preview a:focus-visible{outline:2px solid var(--cyan);outline-offset:-3px}
+.interface-preview img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.interface-preview figcaption{padding:10px 12px;border-top:1px solid #314956;color:#b8ced8;font:700 11px 'IBM Plex Mono',monospace;letter-spacing:.04em}
