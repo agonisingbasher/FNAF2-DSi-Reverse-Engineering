@@ -1,19 +1,30 @@
 (() => {
   "use strict";
-  const partSize = [9360000, 9360000, 9360000, 7926912];
-  const digest = "63f46ceaa0516ab57383bb0c6ebcd95b91706783751c4765ea1992e4753ad7c8";
-  const name = "FNAF2-V19.8-DSi-NORMAL.nds";
+  const releases = {
+    "v19.8": {
+      partSize: [9360000, 9360000, 9360000, 7926912],
+      digest: "63f46ceaa0516ab57383bb0c6ebcd95b91706783751c4765ea1992e4753ad7c8",
+      name: "FNAF2-V19.8-DSi-NORMAL.nds",
+      dir: "updates/v19.8-interface"
+    },
+    "v19.9": {
+      partSize: [9360000, 9360000, 9360000, 9360000, 2463232],
+      digest: "87de56d9584db91eb221933ede40f59efa48ac5affc32150fbe6046d6896702e",
+      name: "FNAF2-V19.9-DSi-NORMAL.nds",
+      dir: "updates/v19.9-features"
+    }
+  };
   const messages = {
     pt: ["Preparando o .nds…", "Arquivo verificado. Download iniciado.", "Não consegui preparar o arquivo. Tente novamente."],
     en: ["Preparing the .nds…", "File verified. Download started.", "The file could not be prepared. Please try again."],
     es: ["Preparando el .nds…", "Archivo verificado. Descarga iniciada.", "No se pudo preparar el archivo. Inténtalo de nuevo."],
     fr: ["Préparation du fichier .nds…", "Fichier vérifié. Téléchargement lancé.", "Impossible de préparer le fichier. Réessayez."]
   };
-  let pending;
-  async function playerFile() {
+  const pending = new Map();
+  async function playerFile({partSize, digest, dir}) {
     const rom = new Uint8Array(partSize.reduce((a, b) => a + b, 0));
     await Promise.all(partSize.map(async (size, i) => {
-      const part = new URL(`updates/v19.8-interface/player.${i + 1}.bin`, document.baseURI);
+      const part = new URL(`${dir}/player.${i + 1}.bin`, document.baseURI);
       const response = await fetch(part);
       if (!response.ok) throw new Error(`Download part ${i + 1}:${response.status}`);
       const data = await response.arrayBuffer();
@@ -28,6 +39,9 @@
   document.querySelectorAll("[data-player-rom]").forEach(link => {
     link.addEventListener("click", async event => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      const version = link.getAttribute("data-player-rom") || "v19.8";
+      const release = releases[version];
+      if (!release) return;
       event.preventDefault();
       if (link.getAttribute("aria-busy") === "true") return;
       const language = (document.documentElement.lang || "pt").split("-")[0];
@@ -41,13 +55,14 @@
       }
       status.textContent = copy[0];
       link.setAttribute("aria-busy", "true");
-      const job = pending || (pending = playerFile());
+      const job = pending.get(version) || playerFile(release);
+      pending.set(version, job);
       try {
         const file = await job;
         const url = URL.createObjectURL(file);
         const save = document.createElement("a");
         save.href = url;
-        save.download = name;
+        save.download = release.name;
         document.body.append(save);
         save.click();
         save.remove();
@@ -57,7 +72,7 @@
         console.error(error);
         status.textContent = copy[2];
       } finally {
-        if (pending === job) pending = null;
+        if (pending.get(version) === job) pending.delete(version);
         link.removeAttribute("aria-busy");
       }
     });

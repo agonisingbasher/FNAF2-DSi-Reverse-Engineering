@@ -209,3 +209,8 @@ h2,h3{overflow-wrap:break-word}.feature-grid{grid-template-columns:repeat(3,minm
 .interface-preview a:focus-visible{outline:2px solid var(--cyan);outline-offset:-3px}
 .interface-preview img{display:block;width:100%;height:auto;image-rendering:pixelated}
 .interface-preview figcaption{padding:10px 12px;border-top:1px solid #314956;color:#b8ced8;font:700 11px 'IBM Plex Mono',monospace;letter-spacing:.04em}
+
+/* Community patch cards: keep release notes readable at every screen width. */
+.update-layout.update-layout-single{grid-template-columns:minmax(0,1fr)}
+.update-layout-single h3{margin-top:0}
+.update-layout .patch-credit{margin:18px 0;color:#d9f2ff;overflow-wrap:anywhere}
