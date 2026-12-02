@@ -9,9 +9,9 @@
     },
     "v19.9": {
       partSize: [9360000, 9360000, 9360000, 9360000, 5215744],
-      digest: "26109c3ea951237f53c4bb064f7fc7a536c2845581f96cf736fbbed79337f559",
+      digest: "16405de4ba94b88787ed8b720a75ef23fd7f4e581820f736928fff03b2d78d4e",
       name: "FNAF2-V19.9-DSi-NORMAL.nds",
-      dir: "updates/v19.9-features-26109c3e"
+      dir: "updates/v19.9-r2-16405de4"
     }
   };
   const messages = {
