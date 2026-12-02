@@ -8,10 +8,10 @@
       dir: "updates/v19.8-interface"
     },
     "v19.9": {
-      partSize: [9360000, 9360000, 9360000, 9360000, 2463232],
-      digest: "87de56d9584db91eb221933ede40f59efa48ac5affc32150fbe6046d6896702e",
+      partSize: [9360000, 9360000, 9360000, 9360000, 5215744],
+      digest: "26109c3ea951237f53c4bb064f7fc7a536c2845581f96cf736fbbed79337f559",
       name: "FNAF2-V19.9-DSi-NORMAL.nds",
-      dir: "updates/v19.9-features"
+      dir: "updates/v19.9-features-26109c3e"
     }
   };
   const messages = {
