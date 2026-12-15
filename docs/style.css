@@ -214,15 +214,3 @@ h2,h3{overflow-wrap:break-word}.feature-grid{grid-template-columns:repeat(3,minm
 .update-layout.update-layout-single{grid-template-columns:minmax(0,1fr)}
 .update-layout-single h3{margin-top:0}
 .update-layout .patch-credit{margin:18px 0;color:#d9f2ff;overflow-wrap:anywhere}
-
-/* Keep the promotional artwork version-neutral at every card width. */
-.release-promo-link { position: relative; }
-.release-promo-link::after {
-  content: "";
-  position: absolute;
-  inset: 20.5% 27% auto;
-  height: 3.6%;
-  background: linear-gradient(90deg, #030e16, #02070c 55%, #100511);
-  pointer-events: none;
-  print-color-adjust: exact;
-}
